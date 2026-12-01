@@ -16,7 +16,7 @@ Pod::Spec.new do |s|
   s.vendored_frameworks = 'ios/CapacitorFFmpegNativeCore.xcframework'
   s.frameworks = ['AVFoundation', 'AudioToolbox', 'CoreFoundation', 'CoreGraphics', 'CoreMedia', 'CoreServices', 'CoreVideo', 'QuartzCore', 'Security', 'VideoToolbox']
   s.libraries = ['c++']
-  s.ios.deployment_target = '15.0'
+  s.ios.deployment_target = '16.0'
   s.dependency 'Capacitor'
   s.swift_version = '5.1'
 end
