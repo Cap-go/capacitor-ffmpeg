@@ -109,8 +109,6 @@ bunx cap sync
 | Android  | Partial native implementation | `convertImage`, `convertAudio`, and `reencodeVideo` are native; broader FFmpeg media engine parity is still in progress. |
 | Web      | Stub only                     | Media operations are intentionally unsupported right now.                                                                |
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -126,6 +124,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-video-player`](https://github.com/Cap-go/capacitor-video-player) ([docs](https://capgo.app/docs/plugins/video-player/)) — General-purpose native video player (local files, MP4, HLS) on iOS, Android, and Web. Pairs with `capacitor-video-thumbnails` for video previews; for platform-specific players see `capacitor-mux-player`, `capacitor-ivs-player`, `capacitor-jw-player`, and `capacitor-youtube-player`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
