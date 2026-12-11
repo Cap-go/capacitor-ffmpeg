@@ -111,6 +111,22 @@ bunx cap sync
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Looking for a smaller, single-purpose plugin?
+
+If you only need one isolated capability from this plugin without the full feature set:
+
+- [`@capgo/capacitor-file-compressor`](https://github.com/Cap-go/capacitor-file-compressor) ([docs](https://capgo.app/docs/plugins/file-compressor/)) — Focused alternative if you only need Client-side image format conversion & compression (JPEG, PNG, WebP, HEIF). Uses lightweight OS-native image encoders across iOS, Android, and Web (with aspect-preserving resizing and quality control) without adding heavy FFmpeg native binaries to app size.
+- [`@capgo/capacitor-video-thumbnails`](https://github.com/Cap-go/capacitor-video-thumbnails) ([docs](https://capgo.app/docs/plugins/video-thumbnails/)) — Focused alternative if you only need Extracting thumbnail frames from video files at specific timestamps. Tiny OS-native thumbnail extractor (`AVAssetImageGenerator` / `MediaMetadataRetriever`) supporting both local files and authenticated remote URLs without bundling FFmpeg.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-video-player`](https://github.com/Cap-go/capacitor-video-player) ([docs](https://capgo.app/docs/plugins/video-player/)) — General-purpose native video player (local files, MP4, HLS) on iOS, Android, and Web. Pairs with `capacitor-video-thumbnails` for video previews; for platform-specific players see `capacitor-mux-player`, `capacitor-ivs-player`, `capacitor-jw-player`, and `capacitor-youtube-player`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`getCapabilities()`](#getcapabilities)
